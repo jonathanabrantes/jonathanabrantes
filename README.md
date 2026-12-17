@@ -5,8 +5,7 @@
 🏆 MIT Technology Review **Innovators Under 35 Brasil 2025** · 📍 Brasília, Brazil · 🌎 Remote
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-iamabrantes-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iamabrantes/)
-[![Resume](https://img.shields.io/badge/Resume-online-222222?style=flat&logo=readthedocs&logoColor=white)](https://jonathanabrantes.github.io/resume)
-[![Website](https://img.shields.io/badge/Website-jonathanabrantes.github.io-222222?style=flat&logo=githubpages&logoColor=white)](https://jonathanabrantes.github.io/)
+[![Resume](https://img.shields.io/badge/Resume-online%20%2B%20PDF-222222?style=flat&logo=readthedocs&logoColor=white)](https://jonathanabrantes.github.io/)
 
 ## What I do
 
